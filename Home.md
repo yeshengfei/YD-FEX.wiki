@@ -8,7 +8,7 @@ Welcome to the YD-FEX wiki!
 * [moon] (http://github.com/yeshengfei)
 * one 
 * [penghui.si] (http://github.com/angleone)
-* [xiaojian.dong] (http://github.com/xiaojian.dong)
+* [xiaojian.dong] (http://github.com/xiaojiandong)
 
 
  
